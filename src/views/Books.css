@@ -1,0 +1,134 @@
+.books-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  h1, h2 {
+    color: #ede4e4;
+  }
+  
+  .books-options {
+    margin-bottom: 20px;
+  }
+  
+  .book-option {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .book-option.create {
+    background-color: #28a745;
+  }
+  
+  .book-option.create:hover {
+    background-color: #218838;
+  }
+  
+  .book-form-container {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+  }
+  
+  .book-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .book-form input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+  }
+  
+  .book-form button, .delete-confirmation button {
+    padding: 10px;
+    font-size: 16px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .book-form button[type="submit"], .delete-confirmation button:first-child {
+    background-color: #007bff;
+  }
+  
+  .book-form button[type="submit"]:hover, .delete-confirmation button:first-child:hover {
+    background-color: #0056b3;
+  }
+  
+  .book-form button[type="button"], .delete-confirmation button:last-child {
+    background-color: #6c757d;
+  }
+  
+  .book-form button[type="button"]:hover, .delete-confirmation button:last-child:hover {
+    background-color: #f5f7f9;
+  }
+  
+  .books-list table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .books-list th, .books-list td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+  }
+  
+  .books-list th {
+    background-color: #56606a;
+    font-weight: bold;
+  }
+  
+  .book-action {
+    padding: 6px 12px;
+    font-size: 14px;
+    color: rgb(230, 234, 236);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-right: 5px;
+  }
+  
+  .book-action.edit {
+    background-color: #ffc107;
+  }
+  
+  .book-action.edit:hover {
+    background-color: #e0a800;
+  }
+  
+  .book-action.delete {
+    background-color: #5d7e99;
+  }
+  
+  .book-action.delete:hover {
+    background-color: #5d7e99;
+  }
+  
+  .delete-confirmation {
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .delete-confirmation p {
+    margin-bottom: 15px;
+    color: #721c24;
+  }

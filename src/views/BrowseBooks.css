@@ -1,0 +1,276 @@
+/* src/views/BrowseBooks.css
+
+.browse-books-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.browse-books-container h1 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.browse-books-list {
+  margin-top: 20px;
+}
+
+.browse-books-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.browse-books-list th,
+.browse-books-list td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.browse-books-list th {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.browse-books-list tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.browse-books-list tr:hover {
+  background-color: #eaeaea;
+}
+
+.browse-books-list td[colspan="3"] {
+  text-align: center;
+  font-style: italic;
+  color: #777;
+} */
+
+/* 
+.browse-books-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+.browse-books-container h1 {
+  font-size: 2.5rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.book-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.book-item {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.book-item h3 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.book-item p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.book-item p span {
+  font-weight: bold;
+  color: #333;
+}
+
+.book-item .description {
+  margin-top: 15px;
+  color: #666;
+  font-style: italic;
+}
+
+.book-item .published-year {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #888;
+}
+
+button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+} */
+
+
+
+
+/* 
+
+
+
+.browse-books-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.browse-books-container h1 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-item {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.book-item h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.book-item p {
+  margin: 5px 0;
+}
+
+.book-item span {
+  font-weight: bold;
+}
+
+.error-message {
+  color: red;
+  font-weight: bold;
+}
+
+.published-year {
+  font-style: italic;
+  color: #777;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+} */
+
+
+/* 
+
+.browse-books-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.browse-books-container h1 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-item {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.book-item h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.book-item p {
+  margin: 5px 0;
+}
+
+.book-item span {
+  font-weight: bold;
+}
+
+.error-message {
+  color: red;
+  font-weight: bold;
+}
+
+.published-year {
+  font-style: italic;
+  color: #777;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+} */
+
+
+.browse-books-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.browse-books-container h1 {
+  font-size: 2rem;
+  color: #f4f4f4;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-item {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.book-item h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.book-item p {
+  margin: 5px 0;
+}
+
+.book-item span {
+  font-weight: bold;
+}
+
+.error-message {
+  color: red;
+  font-weight: bold;
+}
